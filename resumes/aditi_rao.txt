@@ -1,0 +1,18 @@
+Name: Aditi Rao
+Experience: 4 Years
+Location: Bangalore, India
+
+Summary
+ML Engineer with expertise in computer vision, face detection, and OCR models.
+
+Skills
+TensorFlow, CNN, Computer Vision, OpenCV, Python
+
+Education
+B.Tech, PES University
+
+Experience
+ML Engineer – VisionAI (2022–Present) (2 years)
+
+Developed face detection models
+Built OCR pipeline for document processing

@@ -1,0 +1,19 @@
+Name: Shruti Iyer
+Experience: 6 Years
+Location: Chennai, India
+
+Summary
+Technical Writer with expertise in API documentation, SaaS platforms, and technical content creation.
+
+Skills
+API Documentation, Markdown, Confluence, Technical Writing
+
+Education
+B.A., Madras University
+
+Experience
+Technical Writer – DocHub (2018–Present) (6 years)
+
+Created comprehensive API documentation
+Managed SaaS product documentation
+Trained 20+ technical writers

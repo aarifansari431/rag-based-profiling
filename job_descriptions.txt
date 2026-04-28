@@ -1,0 +1,47 @@
+====== JOB DESCRIPTIONS ======
+
+JD 1 — Senior Python AI/ML Engineer
+---
+Looking for Python engineer with NLP, LLM, embeddings, FAISS/Pinecone, FastAPI, AWS experience to build RAG and semantic search systems.
+
+Best matches: Rahul Mehta, Harsh Vardhan, Sahil Kapoor
+
+---
+
+JD 2 — Angular Frontend Architect
+---
+Need Angular expert with Micro Frontend, NgRx, performance optimization, module federation, and scalable UI architecture.
+
+Best matches: Aarav Sharma
+
+---
+
+JD 3 — DevOps Cloud Engineer
+---
+AWS, Kubernetes, Terraform, CI/CD pipelines, monitoring, container orchestration for microservices.
+
+Best matches: Sneha Kulkarni, Gaurav Mishra
+
+---
+
+JD 4 — Java Spring Boot Backend Engineer
+---
+Strong in Java, Spring Boot, Kafka, Redis, Microservices, REST APIs, event-driven architecture.
+
+Best matches: Vikram Patel
+
+---
+
+JD 5 — Data Engineer
+---
+Spark, Hadoop, Airflow, ETL, Data Warehouse, AWS Glue, big data processing.
+
+Best matches: Nandini Roy, Kavita Menon
+
+---
+
+JD 6 — QA Automation Lead
+---
+Selenium/Cypress/Playwright, API testing, automation frameworks, CI integration.
+
+Best matches: Manish Gupta

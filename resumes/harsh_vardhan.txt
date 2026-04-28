@@ -1,0 +1,19 @@
+Name: Harsh Vardhan
+Experience: 10 Years
+Location: Bangalore, India
+
+Summary
+AI Researcher with 10 years of experience in NLP, transformers, and published research papers.
+
+Skills
+Transformers, GPT, NLP, Research, PyTorch
+
+Education
+M.Tech, IISc
+
+Experience
+AI Researcher – ResearchLab (2014–Present) (10 years)
+
+Published 6 NLP research papers
+Contributed to transformer architectures
+Led ML research team of 5 engineers

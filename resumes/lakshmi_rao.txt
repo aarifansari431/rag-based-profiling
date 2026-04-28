@@ -1,0 +1,19 @@
+Name: Lakshmi Rao
+Experience: 5 Years
+Location: Vizag, India
+
+Summary
+Power BI Developer with expertise in executive dashboards, DAX, and business intelligence.
+
+Skills
+Power BI, DAX, SQL, Data Visualization, Analytics
+
+Education
+B.Sc, Andhra University
+
+Experience
+Power BI Developer – BI Solutions (2019–Present) (5 years)
+
+Created executive dashboards for C-suite
+Implemented DAX calculations
+Designed reports for 50+ business users

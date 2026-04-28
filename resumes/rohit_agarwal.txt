@@ -1,0 +1,18 @@
+Name: Rohit Agarwal
+Experience: 9 Years
+Location: Kolkata, India
+
+Summary
+SAP Consultant with expertise in ERP implementations, FICO, and enterprise systems.
+
+Skills
+SAP FICO, ERP, ABAP, Configuration
+
+Education
+B.Tech, Jadavpur University
+
+Experience
+SAP Consultant – EnterprisePro (2015–Present) (9 years)
+
+Led ERP implementations for Fortune 500 companies
+Managed financial modules configuration

@@ -1,0 +1,19 @@
+Name: Omkar Joshi
+Experience: 5 Years
+Location: Pune, India
+
+Summary
+Rust Systems Engineer specializing in high-performance services and systems programming.
+
+Skills
+Rust, Systems Programming, Linux, Performance Optimization
+
+Education
+B.Tech, COEP
+
+Experience
+Rust Engineer – PerfSys (2019–Present) (5 years)
+
+Developed high-performance microservices
+Implemented concurrent systems in Rust
+Optimized system performance by 70%

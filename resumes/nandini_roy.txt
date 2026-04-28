@@ -1,0 +1,19 @@
+Name: Nandini Roy
+Experience: 7 Years
+Location: Gurgaon, India
+
+Summary
+Data Engineer with expertise in big data processing, Spark, Hadoop, and AWS data platforms.
+
+Skills
+Spark, Hadoop, Airflow, AWS Glue, ETL, Big Data
+
+Education
+B.Tech, Delhi University
+
+Experience
+Data Engineer – DataLake (2017–Present) (7 years)
+
+Built Spark pipelines processing petabytes of data
+Designed Hadoop clusters
+Implemented Airflow orchestration

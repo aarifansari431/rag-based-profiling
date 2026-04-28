@@ -1,0 +1,18 @@
+Name: Priya Nair
+Experience: 5 Years
+Location: Chennai, India
+
+Summary
+Data Scientist with expertise in machine learning, NLP, and business analytics. Strong background in building recommendation engines and customer segmentation models.
+
+Skills
+Python, Pandas, Scikit-learn, XGBoost, NLP, Tableau, SQL
+
+Education
+M.Sc Data Science, Anna University
+
+Experience
+Data Scientist – RetailAI (2021–Present) (3 years)
+
+Built recommendation engine increasing sales by 18%
+Performed customer segmentation using clustering

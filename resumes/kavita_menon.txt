@@ -1,0 +1,19 @@
+Name: Kavita Menon
+Experience: 7 Years
+Location: Kochi, India
+
+Summary
+ETL Engineer specializing in banking data warehouse pipelines using Informatica and modern ETL tools.
+
+Skills
+Informatica, ETL, Data Warehouse, SQL, Banking
+
+Education
+B.Tech, CUSAT
+
+Experience
+ETL Engineer – DataFlow (2017–Present) (7 years)
+
+Built banking ETL pipelines processing 10M+ records daily
+Optimized data warehouse queries
+Implemented data quality checks

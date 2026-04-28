@@ -1,0 +1,19 @@
+Name: Ankit Srivastava
+Experience: 7 Years
+Location: Bhopal, India
+
+Summary
+.NET Developer specialized in building enterprise insurance portals with .NET Core and SQL Server.
+
+Skills
+.NET Core, C#, SQL Server, ASP.NET, Microservices
+
+Education
+B.Tech, MANIT
+
+Experience
+.NET Developer – InsureNet (2017–Present) (7 years)
+
+Developed insurance portal applications
+Built microservices using .NET Core
+Optimized SQL Server performance

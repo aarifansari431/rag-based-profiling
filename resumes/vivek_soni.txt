@@ -1,0 +1,19 @@
+Name: Vivek Soni
+Experience: 6 Years
+Location: Indore, India
+
+Summary
+Salesforce Developer with expertise in Apex, Lightning components, and CRM customization.
+
+Skills
+Apex, Lightning, Salesforce, CRM, Sales Automation
+
+Education
+B.Tech, SGSITS
+
+Experience
+Salesforce Dev – CRMPro (2018–Present) (6 years)
+
+Developed Apex classes for business logic
+Built Lightning components for sales team
+Customized Salesforce for enterprise clients

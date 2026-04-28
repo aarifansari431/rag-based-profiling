@@ -1,0 +1,13 @@
+Name: John Doe
+
+Education:
+- Bachelor's in Computer Science, 2015-2019
+
+Experience:
+- Software Engineer at XYZ Corp, 2019-Present (5 years)
+- Intern at ABC Inc, 2018-2019
+
+Skills:
+- Python
+- Machine Learning
+- Data Analysis

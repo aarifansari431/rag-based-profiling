@@ -1,0 +1,18 @@
+Name: Ritesh Verma
+Experience: 6 Years
+Location: Noida, India
+
+Summary
+Mobile App Developer specializing in Flutter cross-platform development. Built fintech applications with millions of downloads.
+
+Skills
+Flutter, Dart, Firebase, REST APIs, Bloc, Provider
+
+Education
+B.Tech, AKTU
+
+Experience
+Flutter Dev – AppWorks (2019–Present) (5 years)
+
+Built fintech app with 1M+ downloads
+Integrated Firebase auth and notifications

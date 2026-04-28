@@ -1,0 +1,18 @@
+Name: Karan Malhotra
+Experience: 10 Years
+Location: Delhi, India
+
+Summary
+Cybersecurity Specialist with 10 years of experience in penetration testing, SOC operations, and security architecture.
+
+Skills
+Penetration Testing, OWASP, SIEM, SOC, Burp Suite, Metasploit, Network Security
+
+Education
+B.Tech, NSIT Delhi
+
+Experience
+Security Lead – SecureNet (2018–Present) (6 years)
+
+Conducted VAPT for banking applications
+Implemented SOC monitoring with SIEM

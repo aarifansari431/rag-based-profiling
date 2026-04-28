@@ -1,0 +1,19 @@
+Name: Riya Kapoor
+Experience: 5 Years
+Location: Delhi, India
+
+Summary
+UI/UX Designer with expertise in fintech design, wireframing, and modern design tools.
+
+Skills
+Figma, Adobe XD, Wireframing, Prototyping, UX Research
+
+Education
+B.Des, NIFT
+
+Experience
+UI/UX Designer – FinUI (2019–Present) (5 years)
+
+Redesigned fintech platform improving conversion by 35%
+Created design system for 50+ components
+Conducted UX research with 200+ users

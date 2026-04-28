@@ -1,0 +1,19 @@
+Name: Pooja Singh
+Experience: 6 Years
+Location: Lucknow, India
+
+Summary
+Android Developer with 6 years of experience in EdTech applications, MVVM architecture, and modern Android development.
+
+Skills
+Kotlin, MVVM, Retrofit, Android, Firebase
+
+Education
+B.Tech, AKTU
+
+Experience
+Android Developer – EdLearn (2018–Present) (6 years)
+
+Built EdTech Android apps with 500k+ downloads
+Implemented MVVM architecture
+Integrated Firebase messaging

@@ -1,0 +1,18 @@
+Name: Manish Gupta
+Experience: 7 Years
+Location: Gurgaon, India
+
+Summary
+QA Automation Engineer with 7 years of experience in building robust automation frameworks and leading quality assurance initiatives.
+
+Skills
+Selenium, Cypress, Playwright, API Testing, JMeter, Jenkins
+
+Education
+B.Tech, Kurukshetra University
+
+Experience
+QA Lead – TestPro (2020–Present) (4 years)
+
+Built automation framework from scratch
+Reduced regression time from 3 days to 4 hours

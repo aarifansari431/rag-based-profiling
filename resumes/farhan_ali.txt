@@ -1,0 +1,19 @@
+Name: Farhan Ali
+Experience: 6 Years
+Location: Bangalore, India
+
+Summary
+Golang Backend Engineer with expertise in gRPC, microservices, and payment systems.
+
+Skills
+Go, gRPC, Microservices, Docker, Payment Systems
+
+Education
+B.Tech, VTU
+
+Experience
+Go Backend Dev – PaymentHub (2018–Present) (6 years)
+
+Built payment systems backend in Go
+Implemented gRPC services
+Containerized microservices with Docker

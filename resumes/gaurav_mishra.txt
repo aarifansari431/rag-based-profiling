@@ -1,0 +1,19 @@
+Name: Gaurav Mishra
+Experience: 8 Years
+Location: Noida, India
+
+Summary
+Site Reliability Engineer focused on maintaining 99.99% uptime systems with AWS monitoring and incident management.
+
+Skills
+SRE, Monitoring, Incident Management, AWS, Kubernetes
+
+Education
+B.Tech, DTU
+
+Experience
+SRE – ReliableOps (2016–Present) (8 years)
+
+Maintained 99.99% uptime for critical systems
+Implemented monitoring with Prometheus
+Led incident response team

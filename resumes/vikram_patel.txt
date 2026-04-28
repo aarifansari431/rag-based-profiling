@@ -1,0 +1,19 @@
+Name: Vikram Patel
+Experience: 6 Years
+Location: Ahmedabad, India
+
+Summary
+Backend Engineer with expertise in microservices architecture, event-driven systems, and scalable REST APIs.
+
+Skills
+Java 17, Spring Boot, Microservices, Kafka, Redis, MySQL, JPA, Design Patterns
+
+Education
+B.Tech Computer Engineering, DAIICT
+
+Experience
+Backend Engineer – LogiKart (2020–Present) (4 years)
+
+Designed event-driven architecture using Kafka
+Implemented caching with Redis
+Built REST APIs for order management

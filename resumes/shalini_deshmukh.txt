@@ -1,0 +1,18 @@
+Name: Shalini Deshmukh
+Experience: 9 Years
+Location: Pune, India
+
+Summary
+Database Engineer with expertise in query optimization, data modeling, and ETL pipeline design. Specialized in both relational and NoSQL databases.
+
+Skills
+PostgreSQL, MongoDB, Query Optimization, Indexing, Data Modeling, ETL
+
+Education
+M.Tech Database Systems, COEP
+
+Experience
+DB Engineer – DataGrid (2018–Present) (6 years)
+
+Optimized queries reducing latency by 60%
+Designed data warehouse pipelines

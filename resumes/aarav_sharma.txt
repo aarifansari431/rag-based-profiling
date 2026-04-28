@@ -1,0 +1,24 @@
+Name: Aarav Sharma
+Experience: 9 Years
+Location: Pune, India
+
+Summary
+Frontend Architect specializing in Angular Micro Frontends, performance optimization, and enterprise UI architecture.
+
+Skills
+Angular, TypeScript, NgRx, Module Federation, RxJS, SCSS, Jest, Karma, Nx Monorepo
+
+Education
+B.E. Information Technology, Mumbai University
+
+Experience
+Frontend Architect – FinCore (2020–Present) (4 years)
+
+Designed MFE architecture with 5 Angular libraries
+Implemented dynamic i18n label capture system
+Reduced bundle size by 40%
+
+Senior Angular Dev – PayNet (2016–2020) (4 years)
+
+Built rule engine forms with dynamic rendering
+Created reusable UI libraries

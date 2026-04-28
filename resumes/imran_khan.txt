@@ -1,0 +1,19 @@
+Name: Imran Khan
+Experience: 6 Years
+Location: Indore, India
+
+Summary
+Backend Developer specializing in Node.js, Express, and MongoDB. Built scalable e-commerce REST APIs.
+
+Skills
+Node.js, Express, MongoDB, JWT, REST APIs
+
+Education
+B.Tech, DAVV
+
+Experience
+Backend Developer – EcommHub (2018–Present) (6 years)
+
+Built REST APIs for e-commerce platform
+Implemented JWT authentication
+Optimized MongoDB queries

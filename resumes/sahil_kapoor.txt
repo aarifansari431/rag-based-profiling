@@ -1,0 +1,19 @@
+Name: Sahil Kapoor
+Experience: 3 Years
+Location: Remote
+
+Summary
+Prompt Engineer and LLM Specialist with expertise in RAG systems, embeddings, and building resume-JD matchers.
+
+Skills
+Prompt Engineering, RAG, OpenAI, Pinecone, Embeddings, LLM
+
+Education
+B.Tech, BITS Pilani
+
+Experience
+LLM Engineer – AIStartup (2023–Present) (3 years)
+
+Built resume-JD matching system using RAG
+Implemented embedding pipelines with Pinecone
+Fine-tuned LLM prompts for production systems

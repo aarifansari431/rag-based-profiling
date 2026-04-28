@@ -1,0 +1,19 @@
+Name: Tanmay Bose
+Experience: 5 Years
+Location: Kolkata, India
+
+Summary
+Game Developer with expertise in Unity, C#, and mobile game development.
+
+Skills
+Unity, C#, Game Physics, Game Design, Mobile Games
+
+Education
+B.Tech, MAKAUT
+
+Experience
+Game Developer – PlayStudio (2019–Present) (5 years)
+
+Developed mobile games with 500k+ downloads
+Implemented game physics and AI
+Optimized performance for mobile devices

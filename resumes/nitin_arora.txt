@@ -1,0 +1,19 @@
+Name: Nitin Arora
+Experience: 5 Years
+Location: Chandigarh, India
+
+Summary
+iOS Developer specializing in healthcare applications with expertise in Swift, UIKit, and CoreData.
+
+Skills
+Swift, UIKit, CoreData, iOS, Healthcare
+
+Education
+B.Tech, PEC
+
+Experience
+iOS Developer – HealthApp (2019–Present) (5 years)
+
+Built healthcare iOS applications
+Implemented CoreData persistence
+Integrated APIs with HIPAA compliance

@@ -1,0 +1,15 @@
+Name: Bob Johnson
+
+Education:
+- PhD in AI, 2014-2019
+- Bachelor's in Engineering, 2010-2014
+
+Experience:
+- AI Researcher at JKL, 2019-Present (5 years)
+- Research Assistant, 2014-2019
+
+Skills:
+- Python
+- Deep Learning
+- TensorFlow
+- Research

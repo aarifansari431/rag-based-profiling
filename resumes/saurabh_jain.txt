@@ -1,0 +1,19 @@
+Name: Saurabh Jain
+Experience: 5 Years
+Location: Jaipur, India
+
+Summary
+React Developer with expertise in component libraries, design systems, and modern JavaScript testing.
+
+Skills
+React, Redux, TypeScript, Jest, CSS-in-JS
+
+Education
+B.Tech, RTU
+
+Experience
+React Developer – DesignSys (2019–Present) (5 years)
+
+Built design system with reusable components
+Implemented TypeScript migration
+Created Jest test suite

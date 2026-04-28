@@ -1,0 +1,24 @@
+Name: Rahul Mehta
+Experience: 8 Years
+Location: Bangalore, India
+
+Summary
+Senior AI/ML Engineer with expertise in NLP, LLMs, and production ML systems. Built scalable RAG pipelines and vector search systems.
+
+Skills
+Python, PyTorch, TensorFlow, LangChain, FAISS, Pinecone, FastAPI, Docker, AWS, NLP, Transformers
+
+Education
+B.Tech Computer Science, IIT Delhi
+
+Experience
+Lead ML Engineer – TechNova (2021–Present) (3 years)
+
+Built RAG-based document search using FAISS and OpenAI embeddings
+Designed semantic chunking pipeline for legal documents
+Deployed ML APIs using FastAPI and Docker on AWS ECS
+
+ML Engineer – DataSense (2017–2021) (4 years)
+
+Built resume-job matching engine using BERT embeddings
+Developed NER pipeline for document parsing

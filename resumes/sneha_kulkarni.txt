@@ -1,0 +1,19 @@
+Name: Sneha Kulkarni
+Experience: 7 Years
+Location: Hyderabad, India
+
+Summary
+DevOps & Cloud Engineer with expertise in Kubernetes, CI/CD pipelines, and cloud infrastructure management.
+
+Skills
+AWS, Terraform, Kubernetes, Docker, CI/CD, GitHub Actions, Prometheus, Grafana
+
+Education
+B.Tech, NIT Warangal
+
+Experience
+DevOps Engineer – CloudOps (2019–Present) (5 years)
+
+Managed Kubernetes clusters for 30+ microservices
+Built CI/CD pipelines with GitHub Actions
+Implemented monitoring with Prometheus & Grafana

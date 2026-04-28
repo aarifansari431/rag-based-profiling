@@ -1,0 +1,19 @@
+Name: Megha Shah
+Experience: 6 Years
+Location: Mumbai, India
+
+Summary
+Business Analyst with banking domain expertise in requirements gathering, SQL analysis, and BRD creation.
+
+Skills
+Requirement Gathering, SQL, Excel, BRD, Banking Domain
+
+Education
+B.Tech, NMIMS
+
+Experience
+Business Analyst – BankTech (2020–Present) (4 years)
+
+Gathered requirements for lending systems
+Created detailed Business Requirement Documents
+Analyzed banking workflows

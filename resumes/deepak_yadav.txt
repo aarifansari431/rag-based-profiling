@@ -1,0 +1,19 @@
+Name: Deepak Yadav
+Experience: 8 Years
+Location: Patna, India
+
+Summary
+Network Engineer with expertise in data center networks, Cisco infrastructure, and routing.
+
+Skills
+Cisco, Routing, Switching, Firewalls, MPLS
+
+Education
+B.Tech, IIT Patna
+
+Experience
+Network Engineer – DataCenterNet (2016–Present) (8 years)
+
+Architected data center networks
+Managed Cisco infrastructure for 100+ servers
+Implemented firewall security policies
